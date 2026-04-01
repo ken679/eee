@@ -1,0 +1,13 @@
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\KenClicker.csprojResolveAssemblyReference.cache
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\WindowAim.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\WindowAimType.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\WindowMouseClick.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\WindowPvpTips.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\WindowSprint.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\App.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\KenClicker_Content.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\KenClicker_MarkupCompile.cache
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\KenClicker_MarkupCompile.lref
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\WindowOverlay.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\Bedrock-Clicker-Source\obj\Release\MainWindow.g.cs
+C:\Users\TANAY\Downloads\bedrock-clicker-main\bedrock-clicker-main\e\obj\Release\KenClicker.csproj.AssemblyReference.cache
